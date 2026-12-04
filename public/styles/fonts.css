@@ -1,12 +1,12 @@
 /**
  * Brand typography - single source of truth.
- * Headings: Space Grotesk · Body / UI: Plus Jakarta Sans
+ * Headings: Saira · Body / UI: Source Sans 3
  * Loaded after master.css so these rules win the cascade.
  */
 
 :root {
-  --font-heading: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-heading: "Saira", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-sans: var(--font-body);
   --font-serif: Georgia, "Times New Roman", Times, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -132,7 +132,7 @@ button {
 .lb__hero-title {
   font-family: var(--font-heading);
   font-weight: var(--weight-bold);
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   line-height: var(--leading-tight);
 }
 
