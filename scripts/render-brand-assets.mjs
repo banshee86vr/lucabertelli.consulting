@@ -100,11 +100,11 @@ function woffToSfnt(woff) {
 
 const fontDir = mkdtempSync(join(tmpdir(), "brand-fonts-"));
 const fontFiles = [
-	["@fontsource/plus-jakarta-sans", "plus-jakarta-sans-latin-500-normal.woff"],
-	["@fontsource/plus-jakarta-sans", "plus-jakarta-sans-latin-600-normal.woff"],
-	["@fontsource/plus-jakarta-sans", "plus-jakarta-sans-latin-700-normal.woff"],
-	["@fontsource/space-grotesk", "space-grotesk-latin-500-normal.woff"],
-	["@fontsource/space-grotesk", "space-grotesk-latin-700-normal.woff"],
+	["@fontsource/source-sans-3", "source-sans-3-latin-500-normal.woff"],
+	["@fontsource/source-sans-3", "source-sans-3-latin-600-normal.woff"],
+	["@fontsource/source-sans-3", "source-sans-3-latin-700-normal.woff"],
+	["@fontsource/saira", "saira-latin-500-normal.woff"],
+	["@fontsource/saira", "saira-latin-700-normal.woff"],
 ].map(([pkg, file]) => {
 	const dest = join(fontDir, file.replace(/\.woff$/, ".ttf"));
 	writeFileSync(dest, woffToSfnt(readFileSync(fontFile(pkg, file))));
@@ -158,10 +158,10 @@ function cardSvg(lines) {
   <g transform="translate(${textX} ${num(markY)}) scale(${num(scale)})">
     ${markPaths(MARK)}
   </g>
-  <text x="${textX}" y="${eyebrowY}" fill="${MARK}" font-family="Plus Jakarta Sans" font-weight="600" font-size="${eyebrow}" letter-spacing="1.4">Luca Bertelli Consulting</text>
-  <text x="${textX}" y="${nameY}" fill="${INK}" font-family="Space Grotesk" font-weight="700" font-size="${name}">Luca Bertelli</text>
-  <text x="${textX}" y="${roleY}" fill="${ROLE}" font-family="Plus Jakarta Sans" font-weight="500" font-size="${role}">${lines[0]}</text>
-  <text x="${textX}" y="${roleY + roleStep}" fill="${ROLE}" font-family="Plus Jakarta Sans" font-weight="500" font-size="${role}">${lines[1]}</text>
+  <text x="${textX}" y="${eyebrowY}" fill="${MARK}" font-family="Source Sans 3 SemiBold" font-weight="400" font-size="${eyebrow}" letter-spacing="1.4">Luca Bertelli Consulting</text>
+  <text x="${textX}" y="${nameY}" fill="${INK}" font-family="Saira" font-weight="700" font-size="${name}">Luca Bertelli</text>
+  <text x="${textX}" y="${roleY}" fill="${ROLE}" font-family="Source Sans 3 Medium" font-weight="400" font-size="${role}">${lines[0]}</text>
+  <text x="${textX}" y="${roleY + roleStep}" fill="${ROLE}" font-family="Source Sans 3 Medium" font-weight="400" font-size="${role}">${lines[1]}</text>
 </svg>
 `;
 }
@@ -174,8 +174,8 @@ function renderSvg(svg, width) {
 		font: {
 			fontFiles,
 			loadSystemFonts: false,
-			defaultFontFamily: "Plus Jakarta Sans",
-			sansSerifFamily: "Plus Jakarta Sans",
+			defaultFontFamily: "Source Sans 3",
+			sansSerifFamily: "Source Sans 3",
 		},
 	});
 	const rendered = resvg.render();
