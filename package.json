@@ -33,12 +33,12 @@
     "astro-seo": "^1.2.0",
     "dotenv": "^18.0.0",
     "hono": "^5.0.0",
-    "http-message-sig": "^0.3.0",
+    "http-message-sig": "^0.4.0",
     "linkedom": "^0.18.14",
     "turndown": "^7.2.4",
     "turndown-plugin-gfm": "^1.0.2",
     "typescript": "^6.0.3",
-    "web-bot-auth": "^0.2.0"
+    "web-bot-auth": "^0.3.0"
   },
   "devDependencies": {
     "@fontsource/saira": "^5.3.0",
