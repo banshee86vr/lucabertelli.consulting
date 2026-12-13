@@ -1,0 +1,9 @@
+{
+	"name": "wrangler",
+	"version": "4.149.0-cf-shim",
+	"private": true,
+	"type": "module",
+	"bin": {
+		"wrangler": "./cli.mjs"
+	}
+}

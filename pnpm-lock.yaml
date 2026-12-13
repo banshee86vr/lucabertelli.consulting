@@ -283,6 +283,9 @@ importers:
       terser:
         specifier: ^5.51.3
         version: 5.51.3
+      wrangler:
+        specifier: file:scripts/wrangler-shim
+        version: file:scripts/wrangler-shim
 
 packages:
 
@@ -3425,6 +3428,10 @@ packages:
   workerd@1.20261208.1:
     resolution: {integrity: sha512-HnSftyCrYnvM7NpTs9Fp/NHLIG4PFw4CFDn5uX+2pncH/EmtB0VFyC9JCnJG/ay1TX3HiyTLzMGhCCUN9/oMUA==}
     engines: {node: '>=16'}
+    hasBin: true
+
+  wrangler@file:scripts/wrangler-shim:
+    resolution: {directory: scripts/wrangler-shim, type: directory}
     hasBin: true
 
   wrap-ansi@7.0.0:
@@ -6605,6 +6612,8 @@ snapshots:
       '@cloudflare/workerd-linux-64': 1.20261208.1
       '@cloudflare/workerd-linux-arm64': 1.20261208.1
       '@cloudflare/workerd-windows-64': 1.20261208.1
+
+  wrangler@file:scripts/wrangler-shim: {}
 
   wrap-ansi@7.0.0:
     dependencies:
