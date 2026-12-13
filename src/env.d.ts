@@ -12,9 +12,14 @@ declare namespace NodeJS {
   }
 }
 
-type KVNamespace = import("@cloudflare/workers-types").KVNamespace;
+type KVNamespace = {
+  get(key: string): Promise<string | null>;
+  put(key: string, value: string): Promise<void>;
+};
+
 type ENV = {
   lb_consulting: KVNamespace;
+  SESSION: KVNamespace;
   /** Ed25519 private JWK, raw JSON or base64url of that JSON. Never commit it. */
   WEB_BOT_AUTH_PRIVATE_JWK?: string;
 };
