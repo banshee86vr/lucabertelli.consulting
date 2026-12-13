@@ -198,3 +198,4 @@ dist
 
 .wrangler
 .vscode/settings.json
+.cloudflare/

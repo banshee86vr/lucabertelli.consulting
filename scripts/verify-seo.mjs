@@ -8,13 +8,15 @@
  *   pnpm run build && node scripts/verify-seo.mjs
  *
  * Optional: pass a different build directory as the first argument.
+ * Defaults to the Cloudflare Vite plugin v2 asset output.
  */
 
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 
-const ROOT = process.argv[2] ?? "dist/client";
+const ROOT =
+  process.argv[2] ?? ".cloudflare/output/v1/workers/default/assets";
 
 if (!fs.existsSync(ROOT)) {
   console.error(`No build found at ${ROOT}. Run "pnpm run build" first.`);

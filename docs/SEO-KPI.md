@@ -161,7 +161,7 @@ pnpm run verify:seo
 For a visual pass:
 
 ```bash
-python3 -m http.server 4321 --directory dist/client
+python3 -m http.server 4321 --directory .cloudflare/output/v1/workers/default/assets
 ```
 
 Then spot-check `/it/`, `/it/servizi/`, one service page, `/it/blog/` and one tag page.

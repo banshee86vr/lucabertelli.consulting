@@ -194,9 +194,6 @@ export default defineConfig({
   adapter: cloudflare({
     imageService: { build: "compile", runtime: "passthrough" },
   }),
-  platformProxy: {
-    enabled: true,
-  },
   vite: {
     resolve: {
       // Astro 7.3.0 injects `astro/_internal/logger` into the workerd bundle,

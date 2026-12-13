@@ -1,5 +1,4 @@
 overrides:
-  wrangler: "^4.149.0"
   axios: ">=1.18.0"
   undici: ">=8.9.0"
   lodash: ">=4.18.0"

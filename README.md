@@ -15,7 +15,7 @@ The site is built with [Astro](https://astro.build/) v7 in server-rendered (SSR)
 Key pieces of the stack:
 
 - **Astro 7 (SSR):** Pages are rendered on the edge, with `astro check` type-checking as part of the build.
-- **Cloudflare Workers + KV:** Hosting and key-value storage, configured in [wrangler.toml](wrangler.toml).
+- **Cloudflare Workers + KV:** Hosting and key-value storage, configured in [cloudflare.config.ts](cloudflare.config.ts).
 - **@astrojs/sitemap & astro-seo:** Sitemap generation and per-page SEO metadata.
 - **SendGrid:** Powers the contact form email delivery.
 - **semantic-release:** Automated versioning and releases from the `main` branch, following Conventional Commits.
@@ -55,8 +55,8 @@ lucabertelli.consulting/
 │   ├── types                 # Shared TypeScript types
 │   └── utils                 # Utility functions
 ├── astro.config.mjs          # Astro config (Cloudflare adapter, sitemap, Vite settings)
-├── setupEnv.js               # Injects secrets into the environment at build time
-└── wrangler.toml             # Cloudflare Workers and KV configuration
+├── cloudflare.config.ts      # Cloudflare Workers and KV configuration
+└── setupEnv.js               # Injects secrets into the environment at build time
 ```
 
 ## Getting Started
@@ -102,7 +102,7 @@ pnpm preview   # preview the production build locally
 
 ## Deployment
 
-The site runs on Cloudflare Workers. [wrangler.toml](wrangler.toml) defines the Worker name, the KV namespaces (`lb_consulting` for runtime secrets, `SESSION` for sessions), and a `preview` environment. Releases are versioned automatically by semantic-release on pushes to `main`.
+The site runs on Cloudflare Workers. [cloudflare.config.ts](cloudflare.config.ts) defines the Worker name, the KV namespaces (`lb_consulting` for runtime secrets, `SESSION` for sessions), and a `preview` mode. Releases are versioned automatically by semantic-release on pushes to `main`. Deploy with `cf` (`pnpm deploy` after a build).
 
 Web Bot Auth signing uses the Worker secret `WEB_BOT_AUTH_PRIVATE_JWK` (the Ed25519 private JWK as JSON, or base64url of that JSON). Local development reads it from `.dev.vars`, which is gitignored. The public key is served without that secret. Signatures are added when the secret matches the published key.
 
