@@ -263,11 +263,11 @@ importers:
         specifier: ^2.0.3
         version: 2.2.0(@types/node@24.12.2)(vite@8.4.2(@types/node@24.12.2)(terser@5.51.3)(yaml@2.9.1))(workerd@1.20261216.1)
       '@fontsource/saira':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.0
       '@fontsource/source-sans-3':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.0
+        version: 6.0.0
       '@resvg/resvg-js':
         specifier: ^2.6.2
         version: 2.6.2
@@ -640,11 +640,11 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource/saira@5.3.0':
-    resolution: {integrity: sha512-Sbc9SUZsXjULjzjDbBYicL+gQSdLlqwEiyHi6Gs5R9PSsdUWTmTa77jH1a8MalWWHafoq6SK/G3ovyIbGEN5Ww==}
+  '@fontsource/saira@6.0.0':
+    resolution: {integrity: sha512-8U64LzipwxcUhdBYIpbN7iXWl61h5w8BirN+6oHbcf8joIhIeaiPAY8M8OrFIoOOlOEanPNGUIRNH5g+Mhdqow==}
 
-  '@fontsource/source-sans-3@5.3.1':
-    resolution: {integrity: sha512-O3YxvbotUOgYI2Zx0bBcEMNjnwitRf9P2+9pd54sMoux1NHrdXnMwZusw2P78lFhEzOPN4glOEQmX0ASaS68uA==}
+  '@fontsource/source-sans-3@6.0.0':
+    resolution: {integrity: sha512-llwph3b4NVBcESBJbc1EDJ5VRADM+cETl0R5x6nz1/Sj4vof75JwvlQ2sVe9HZCBlwXaFO3/ZyWv1L8c6YuUKA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -3924,9 +3924,9 @@ snapshots:
       tslib: 2.8.1
     optional: true
 
-  '@fontsource/saira@5.3.0': {}
+  '@fontsource/saira@6.0.0': {}
 
-  '@fontsource/source-sans-3@5.3.1': {}
+  '@fontsource/source-sans-3@6.0.0': {}
 
   '@img/colour@1.1.0': {}
 
